@@ -63,7 +63,7 @@
     display: flex;
     margin-bottom: 32px;
     padding: 8px 8px 32px;
-    border-bottom: 1px solid rgba(55, 65, 81, 0.2);
+    border-bottom: 1px solid var(--color-divider);
     border-radius: var(--border-radius);
     align-items: flex-start;
     gap: 20px;
@@ -71,7 +71,7 @@
 }
 
 .blog-item:hover {
-    background: rgba(248, 250, 252, 0.8);
+    background: var(--color-surface);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
     transform: translateY(-2px);
 }
@@ -128,7 +128,7 @@
 
 .blog-title {
     margin: 0 0 8px;
-    color: #1f2937;
+    color: var(--color-heading);
     font-size: 16px;
     font-weight: 600;
     line-height: 1.4;
@@ -184,8 +184,8 @@
     padding: 4px 12px;
     border-radius: 4px;
     align-items: center;
-    background: #e5e7eb;
-    color: #374151;
+    background: var(--color-border);
+    color: var(--color-primary);
     font-size: 11px;
     font-style: normal;
     font-weight: 600;

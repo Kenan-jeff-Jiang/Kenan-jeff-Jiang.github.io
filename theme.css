@@ -1,0 +1,96 @@
+:root {
+    color-scheme: light;
+    --theme-control-bg: #f1f5f9;
+    --theme-control-border: #cbd5e1;
+    --theme-control-fg: #475569;
+    --theme-control-active: #ffffff;
+    --theme-control-selected: #1e40af;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --theme-control-bg: #202b3c;
+    --theme-control-border: #475569;
+    --theme-control-fg: #cbd5e1;
+    --theme-control-active: #3b4b64;
+    --theme-control-selected: #f8fafc;
+}
+
+.theme-toggle {
+    position: absolute;
+    top: 50%;
+    right: 24px;
+    display: inline-flex;
+    width: 76px;
+    height: 40px;
+    padding: 3px;
+    border: 1px solid var(--theme-control-border);
+    border-radius: 999px;
+    align-items: center;
+    justify-content: space-around;
+    background: var(--theme-control-bg);
+    color: var(--theme-control-fg);
+    cursor: pointer;
+    transform: translateY(-50%);
+    -webkit-tap-highlight-color: transparent;
+}
+
+.theme-toggle[hidden] { display: none; }
+
+.theme-toggle::before {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--theme-control-active);
+    box-shadow: 0 1px 3px rgb(0 0 0 / 15%);
+    content: "";
+    transition: transform 0.2s ease;
+}
+
+.theme-toggle[aria-checked="true"]::before { transform: translateX(36px); }
+
+.theme-toggle svg {
+    position: relative;
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.theme-toggle[aria-checked="false"] .theme-sun,
+.theme-toggle[aria-checked="true"] .theme-moon {
+    color: var(--theme-control-selected);
+}
+
+.theme-toggle:hover { border-color: var(--theme-control-selected); }
+.theme-toggle:focus-visible { outline: 3px solid #60a5fa; outline-offset: 4px; }
+
+/* The standalone article has no site navigation bar. */
+.post-theme-control {
+    position: absolute;
+    top: 16px;
+    right: 0;
+    left: 0;
+    max-width: 1200px;
+    height: 40px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .theme-toggle { right: 16px; }
+    .post-theme-control { position: relative; top: 12px; margin-bottom: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .theme-toggle::before { transition: none; }
+}
+
+@media print {
+    .theme-toggle, .post-theme-control { display: none; }
+}

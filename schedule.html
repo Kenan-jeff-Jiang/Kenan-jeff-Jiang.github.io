@@ -10,10 +10,13 @@
     <meta property="og:type" content="website">
     <title>Schedule - Kenan Jiang</title>
 
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="theme.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20261128-theme">
     <link rel="stylesheet" href="schedule.css">
     <script src="script.js" defer></script>
     <script src="schedule-config.js" defer></script>
@@ -26,6 +29,10 @@
                 <a href="index.html#bio" class="nav-link">Bio</a>
                 <a href="blog.html" class="nav-link">Blog</a>
                 <a href="schedule.html" class="nav-link active" aria-current="page">Schedule</a>
+                <button class="theme-toggle" type="button" role="switch" aria-label="Night mode" aria-checked="false" title="Switch to night mode" hidden>
+                    <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+                    <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+                </button>
             </div>
         </nav>
     </header>
